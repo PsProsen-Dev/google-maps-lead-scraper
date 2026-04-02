@@ -1,0 +1,10 @@
+{
+  "google_maps_api_key": "YOUR_API_KEY_HERE",
+  "webhook_url": "https://your-crm.com/webhook/leads",
+  "settings": {
+    "max_results_per_query": 20,
+    "search_radius_meters": 50000,
+    "export_format": "both",
+    "deduplicate": true
+  }
+}
